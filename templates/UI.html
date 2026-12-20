@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Rock Paper Scissor Game</title>
+        <link rel="stylesheet" href="{{url_for('static',filename='UI.css')}}">
+    </head>
+    <body>
+        <div id="outer_div">
+            <div id="header_outer_div">
+            <div id="header_div">
+                <h2>Rock Paper Scissor Game</h2>
+            </div>
+            </div>
+            <div id="instruction_div">
+                <p>Rules governing the game:</p>
+                <ol type="1">
+                    <li>Scissor cut paper (Win)</li>
+                    <li>Rock crush scissor (Win)</li>
+                    <li>Paper wrap rock (Win)</li>
+                    <li>Identity option implies Draw (Tie)</li>
+                    <li>1 Win Is credited by 1 point</li>
+                    <li>Two consecutive winning destroy the opponent</li>
+                </ol>
+                <p>Symbols</p>
+                <ul type="circle">
+                    <li>📃 Paper</li>
+                    <li><img src="{{url_for('static',filename='scissors.svg')}}">  Scissorr</li>
+                    <li>🪨 Rock</li>
+                </ul>
+                <h3 id="wish">GOOD LUCK</h3>
+            </div>
+            <div id="play_div">
+                <div id="computer_div">
+                    <h3>COMPUTER <img src="{{url_for('static',filename='laptop-fill.svg')}}" alt="comp_img"></h3>
+                    <div id="computer_inner_div">
+                            <div id="option_div">
+                        <button id="paper_comp">📃</button> <button id="scissor_comp"><img src="{{url_for('static',filename='scissors.svg')}}" alt="scissor"></button> <button id="rock_comp">🪨</button>
+                    </div>
+                    </div>
+                </div>
+                <div id="player_div">
+                    <h3>YOU <img src="{{url_for('static',filename='people-fill.svg')}}" alt="people_img"></h3>
+                    <div id="option_div">
+                        <button id="paper">📃</button> <button id="scissor"><img src="{{url_for('static',filename='scissors.svg')}}" alt="scissor"></button> <button id="rock">🪨</button>
+                    </div>
+                </div>
+                <div id="status_div">
+                    <h3>STATUS ✅ ❌</h3>
+                    <p id="status">WIN/LOSE/DRAW</p>
+                </div>
+            </div>
+            <div id="button_div">
+                <table>
+                    <tr>
+                        <td><button id="play"><img src="{{url_for('static',filename='play-fill.svg')}}" alt="play"></button></td>
+                        <td><button id="quit"><img src="{{url_for('static',filename='stop-fill.svg')}}" alt="quit"></button></td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+        <script src="{{url_for('static', filename='UI.js')}}"></script>
+    </body>
+</html>

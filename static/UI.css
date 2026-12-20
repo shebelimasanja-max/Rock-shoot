@@ -1,0 +1,63 @@
+body{
+    background-color: blueviolet;
+    margin: 0px;
+}
+#outer_div{
+    background-color: orangered;
+    border-radius: 10px;
+    width: fit-content;
+}
+#header_outer_div{
+    background-color: blue;
+    display: flex;
+    justify-content: center;
+}
+#header_div{              
+    height: fit-content;
+    width: fit-content;
+}
+#instruction_div{
+    background-color: white;
+    width: fit-content;
+}
+#play_div{
+    display: flex;
+    align-items: baseline;
+    margin: 10px;
+}
+#button_div{
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+}
+#computer_div,#player_div,#status_div{
+    padding: 10px;
+}
+#computer_div{
+    background-color: gray;
+            }
+#player_div{
+    background-color: cyan;
+    margin-left: 10px;
+}
+#status_div{
+    background-color: darkgreen;
+    margin-left: 10px;
+}
+#paper,#scissor,#rock{
+    background-color:purple;
+    border: white 5px;
+    border-radius: 5px;
+}
+#paper_comp,#scissor_comp,#rock_comp{
+    background-color:cyan;
+    border: white 5px;
+    border-radius: 5px;
+}
+table{
+    border-collapse: separate;
+    border-spacing: 20px;
+}
+#wish{
+    text-align: center;
+}
