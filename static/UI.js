@@ -82,4 +82,5 @@ restart.addEventListener('click',(params)=>{
     paper_comp.style.backgroundColor='cyan';
     scissor_comp.style.backgroundColor='cyan';
     rock_comp.style.backgroundColor='cyan';
+    play_status.textContent="WIN/LOSE/DRAW";
 })
